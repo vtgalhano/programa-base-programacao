@@ -5,19 +5,34 @@ O programa simula o controle de bateria de um drone que faz entregas.
 O drone começa com **4000 mAh** de bateria e **160 km** de autonomia, e consome
 **25 mAh por km** rodado.
 
-A cada corrida, o usuário informa a distância da entrega em km. O programa:
+O usuário usa um menu de opções, de 1 a 4, incluindo o 0.
 
-1. Calcula a distância total, considerando **ida e volta** (distância x 2);
-2. Calcula o consumo de bateria da corrida (25 mAh x distância total);
-3. Verifica se a bateria restante é suficiente:
-   - **Se for suficiente:** libera a entrega, desconta o consumo e mostra a
-     distância total, a bateria restante (mAh) e a autonomia restante (km);
-   - **Se não for suficiente:** avisa que a bateria é insuficiente e o drone
-     precisa recarregar, e o programa é encerrado.
+opção 1 - Registra uma corrida: o usuário informa a distância (só ida), o programa calcula a distância total (ida e volta) e o consumo de bateria, e libera a entrega se a bateria for suficiente;
+opção 2 - Mostra a bateria restante (mAh) e a autonomia restante (km);
+opção 3 - Mostra o histórico de corridas, com o total percorrido, a média, a maior e a menor corrida;
+opção 4 - Recarrega a bateria para 4000 mAh, se o usuário confirmar; e
+opção 0 - Encerra o programa.
 
-O programa também trata entradas inválidas: se o usuário digitar algo que não
-seja número, é exibida uma mensagem de erro e a distância é pedida novamente.
+Se a bateria não for suficiente para a corrida, o programa avisa que o drone precisa recarregar e volta ao menu. Opções inexistentes no menu, texto no lugar de número e distâncias menores ou iguais a zero são recusados, e o programa pede a digitação de novo.
 
+## Exemplo de uso
+
+```
+=== Controle de Drone de Entregas ===
+
+===== MENU =====
+1 - Registrar corrida
+2 - Ver bateria
+3 - Ver historico de corridas
+4 - Recarregar bateria
+0 - Sair
+Escolha uma opcao: 1
+Qual a distancia da corrida em Km (so ida)? 10
+Drone liberado para fazer a entrega!
+Distancia total (ida e volta): 20.00 Km
+Bateria restante: 3500 mAh
+Km restante de autonomia: 140.00 Km
+```
 
 ## Como compilar e executar
 O programa foi desenvolvido e testado no **GDB Online**, um compilador online
@@ -35,23 +50,10 @@ que não exige nenhuma instalação.
    drone. O programa exibe a mensagem de bateria insuficiente e termina.
 
 
-## Exemplo de uso
-
-```
-Qual a distancia desta corrida em Km? 10
-Drone liberado para fazer a entrega!
-Distancia total (ida e volta): 20.000 Km
-Bateria restante: 3500 mAh
-Km restante de autonomia: 140.000 Km
-
-Qual a distancia desta corrida em Km? 80
-Bateria insuficiente! O drone precisa recarregar.
-Sistema encerrado.
-```
 
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
-- Marcos Paulo Dos Santos De Souza
-- Cauan Nogueiro Laport 
+- Nome do integrante 2
 - Nome do integrante 3
-- Nome do integrante 3
+- Nome do integrante 4
+- Nome do integrante 5
