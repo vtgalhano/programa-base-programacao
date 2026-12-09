@@ -51,7 +51,7 @@ Sistema encerrado.
 
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
-- Nome do integrante 2
+- marcos
 - Nome do integrante 3
 - Nome do integrante 3
 - Nome do integrante 3
