@@ -17,18 +17,20 @@ void exibirMenu() {
 
 // Le a opcao do menu e repete a leitura enquanto ela for invalida
 int lerOpcao() {
-    int opcao;
+    int opcao, lido;
 
     printf("Escolha uma opcao: ");
-    if (scanf("%d", &opcao) != 1) {
-        return 0;  // nao digitou um numero: encerra o programa
-    }
+    lido = scanf("%d", &opcao);
 
-    while (opcao < 0 || opcao > 4) {
-        printf("Opcao invalida! Escolha de 0 a 4: ");
-        if (scanf("%d", &opcao) != 1) {
-            return 0;  // nao digitou um numero: encerra o programa
+    while (lido != 1 || opcao < 0 || opcao > 4) {
+        if (lido == EOF) {
+            return 0;  // sem entrada: encerra o programa
         }
+        if (lido == 0) {
+            while (getchar() != '\n');  // descarta o que foi digitado errado
+        }
+        printf("Opcao invalida! Escolha de 0 a 4: ");
+        lido = scanf("%d", &opcao);
     }
 
     return opcao;
@@ -64,7 +66,7 @@ int main() {
     float bateria = BATERIA_MAXIMA;
     float historico[MAX_CORRIDAS];
     int totalCorridas = 0;
-    int opcao, i;
+    int opcao, i, lido;
     float distancia, distanciaTotal, consumo;
     float soma, maior, menor;
     char resposta;
@@ -81,11 +83,17 @@ int main() {
                     printf("Historico cheio! Nao da para registrar mais corridas.\n");
                 } else {
                     printf("Qual a distancia da corrida em Km (so ida)? ");
-                    scanf("%f", &distancia);
+                    lido = scanf("%f", &distancia);
 
-                    while (distancia <= 0) {
-                        printf("Distancia invalida! Digite um valor maior que zero: ");
-                        scanf("%f", &distancia);
+                    while (lido != 1 || distancia <= 0) {
+                        if (lido == EOF) {
+                            return 0;  // sem entrada: encerra o programa
+                        }
+                        if (lido == 0) {
+                            while (getchar() != '\n');  // descarta o que foi digitado errado
+                        }
+                        printf("Distancia invalida! Digite um numero maior que zero: ");
+                        lido = scanf("%f", &distancia);
                     }
 
                     distanciaTotal = distancia * 2;
