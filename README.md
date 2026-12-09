@@ -51,7 +51,7 @@ Sistema encerrado.
 
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
-- marcos
+- Marcos Paulo Dos Santos De Souza
 - Nome do integrante 3
 - Nome do integrante 3
 - Nome do integrante 3
