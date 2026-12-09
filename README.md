@@ -8,9 +8,13 @@ O drone começa com **4000 mAh** de bateria e **160 km** de autonomia, e consome
 O usuário usa um menu de opções, de 1 a 4, incluindo o 0.
 
 opção 1 - Registra uma corrida: o usuário informa a distância (só ida), o programa calcula a distância total (ida e volta) e o consumo de bateria, e libera a entrega se a bateria for suficiente;
+
 opção 2 - Mostra a bateria restante (mAh) e a autonomia restante (km);
+
 opção 3 - Mostra o histórico de corridas, com o total percorrido, a média, a maior e a menor corrida;
+
 opção 4 - Recarrega a bateria para 4000 mAh, se o usuário confirmar; e
+
 opção 0 - Encerra o programa.
 
 Se a bateria não for suficiente para a corrida, o programa avisa que o drone precisa recarregar e volta ao menu. Opções inexistentes no menu, texto no lugar de número e distâncias menores ou iguais a zero são recusados, e o programa pede a digitação de novo.
