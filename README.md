@@ -54,7 +54,6 @@ que não exige nenhuma instalação.
    drone. O programa exibe a mensagem de bateria insuficiente e termina.
 
 
-
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
 - Nome do integrante 2
