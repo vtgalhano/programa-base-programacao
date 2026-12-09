@@ -52,6 +52,6 @@ Sistema encerrado.
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
 - Marcos Paulo Dos Santos De Souza
-- Nome do integrante 3
+- Cauan Nogueiro Laport 
 - Nome do integrante 3
 - Nome do integrante 3
