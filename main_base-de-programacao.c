@@ -9,7 +9,7 @@
 void exibirMenu() {
     printf("\n===== MENU =====\n");
     printf("1 - Registrar corrida\n");
-    printf("2 - Ver bateria\n");
+    printf("2 - Ver consumo da bateria\n");
     printf("3 - Ver historico de corridas\n");
     printf("4 - Recarregar bateria\n");
     printf("0 - Sair\n");
