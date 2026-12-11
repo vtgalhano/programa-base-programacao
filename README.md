@@ -56,7 +56,7 @@ que não exige nenhuma instalação.
 
 ## Integrantes
 - Victor Galhano Velloso Guimarãeas
-- Nome do integrante 2
+- Nathallya Ribeiro Serdeira Garcia 
 - Nome do integrante 3
 - Nome do integrante 4
 - Nome do integrante 5
