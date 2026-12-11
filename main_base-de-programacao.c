@@ -165,6 +165,5 @@ int main() {
         }
     } while (opcao != 0);
 
-    printf("Sistema encerrado.\n");
-    return 0;
+   
 }
