@@ -58,5 +58,5 @@ que não exige nenhuma instalação.
 - Victor Galhano Velloso Guimarãeas
 - Nathallya Ribeiro Serdeira Garcia 
 - Monica Cristina Cabral Marques
-- Nome do integrante 4
+- Cauan Nogueira Laport 
 - Nome do integrante 5
